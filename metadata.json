@@ -1,0 +1,6 @@
+{
+  "name": "iBook G3 Clamshell — Tangerine 3D Model",
+  "description": "Photorealistic interactive Three.js 3D model of the 1999 Apple iBook G3 Clamshell in Tangerine with physical translucent plastics, working hinge, latch, carrying handle, and full hardware detail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
